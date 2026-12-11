@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebWiz in beeld — Lotte Peeters</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <main class="mx-auto max-w-3xl p-6">
+    <h1 class="text-2xl font-bold">WebWiz</h1>
+    <p class="mt-2 text-gray-700">
+      WebWiz is mijn eerste webserver, op een Raspberry Pi. Schuif door de afbeeldingen of kies er één.
+    </p>
+
+    <section aria-labelledby="slideshow-titel" class="mt-6">
+      <h2 id="slideshow-titel" class="text-xl font-bold">Zo ziet WebWiz eruit</h2>
+      
+      <div tabindex="0" role="region" aria-label="Schermafbeeldingen van WebWiz" class="mt-4 flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-300 motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        <figure id="dia-1" class="w-full shrink-0 snap-center">
+          <img src="assets/images/antwerpen.jpg" alt="De Raspberry Pi met een netwerkkabel" width="1200" height="675" class="aspect-video w-full object-cover">
+          <figcaption class="p-3 text-sm text-gray-700">Dia 1 van 3: de Raspberry Pi met de netwerkkabel</figcaption>
+        </figure>
+
+        <figure id="dia-2" class="w-full shrink-0 snap-center">
+          <img src="assets/images/placeholder.png" alt="De website van WebWiz in een browser" loading="lazy" width="1200" height="675" class="aspect-video w-full object-cover">
+          <figcaption class="p-3 text-sm text-gray-700">Dia 2 van 3: de website in een browser</figcaption>
+        </figure>
+
+        <figure id="dia-3" class="w-full shrink-0 snap-center">
+          <img src="assets/images/placeholder.png" alt="De website van WebWiz op een telefoon" loading="lazy" width="1200" height="675" class="aspect-video w-full object-cover">
+          <figcaption class="p-3 text-sm text-gray-700">Dia 3 van 3: dezelfde website op een telefoon</figcaption>
+        </figure>
+      </div>
+
+      <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
+        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+          <span class="sr-only">Dia </span>1
+        </a>
+        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+          <span class="sr-only">Dia </span>2
+        </a>
+        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+          <span class="sr-only">Dia </span>3
+        </a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
