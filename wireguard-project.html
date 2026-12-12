@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireguard Elmin Pijuk</title>
+    <meta name="description" content="Hoofdpagina">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+        @layer base {
+            html { color-scheme: light; }
+            html.dark { color-scheme: dark; }
+        }
+    </style>
+    <link rel="canonical" href="https://elmin-pijuk.netlify.app/wireguard-project">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script defer src="js/darkmode.js"></script>
+    <link rel="icon" type="image/png" href="assets/images/beelogo-32x32.webp">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Elmin Pijuk">
+    <meta property="og:title" content="Elmin Pijuk portfolio netwerkbeheer">
+    <meta property="og:description" content="Bekijk mijn projecten rond netwerken, VPN's en een zelfgebouwde handheldconsole, en neem contact met me op.">
+    <meta property="og:url" content="https://elmin-pijuk.netlify.app/">
+    <meta property="og:image" content="https://elmin-pijuk.netlify.app/assets/images/beelogo-1200x630.webp">
+    <meta property="og:image:alt" content="Bijlogo van website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "CreativeWork",
+            "name": "WireGuard",
+            "description": "Wireguard/VPN beveiling project",
+            "url": "https://elmin-pijuk.netlify.app/wireguard-project.html",
+            "image": "https://elmin-pijuk.netlify.app/assets/images/wireguard-project.webp",
+            "inLanguage": "nl-BE",
+            "author": {
+                "@type": "Person",
+                "name": "Elmin Pijuk",
+                "url": "https://elmin-pijuk.netlify.app/wireguard-project"
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#E8DAC2] dark:bg-[#241B13] dark:text-[#F2E8D5]">
+    <img src="assets/images/Transparante honingraat in hoeken.webp" alt="Achtergrond van pagina" class="fixed inset-0 w-full h-full object-cover -z-10">
+
+    <div class="max-w-6xl mx-auto px-4 py-4">
+
+        <header class="flex flex-wrap sm:flex-nowrap flex-row-reverse justify-between items-center border border-[#C9B48F] p-3 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
+            <a href="index.html" aria-label="Logo" class="border border-gray-400 block w-12 h-12 shrink-0">
+                <img src="assets/images/beelogo.webp" alt="Logo van de website">
+            </a>
+            <button id="modus-knop" type="button" class="cursor-pointer sm:ml-auto sm:mr-4 border border-gray-400 w-25 h-10 rounded-md hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">Dark mode</button>
+            <input type="checkbox" id="menu" class="peer sr-only">
+            <label for="menu" aria-label="Menu" class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 peer-focus-visible:outline-2 sm:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
+                    <path d="M4 5h16"/>
+                    <path d="M4 12h16"/>
+                    <path d="M4 19h16"/>
+                </svg>
+            </label>
+            <nav class="relative hidden w-full peer-checked:block sm:block sm:w-auto">
+                <ul class="flex flex-col mt-1 gap-1 min-w-32 border border-gray-400 text-center rounded-md bg-[#E8DAC2] dark:bg-[#3D3025] p-3 sm:mt-0 sm:flex-row sm:flex-wrap sm:gap-x-4 sm:py-2 sm:min-w-0 sm:bg-transparent">
+                    <li><a href="index.html" class="w-15 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">home</a></li>
+                    <li><a href="portfolio.html" class="w-17 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">portfolio</a></li>
+                    <li><a href="null2-project.html" class="w-15 h-9 pt-1.5 block pb-2 sm:pb-0 font-bold underline hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">project</a></li>
+                    <li><a href="contact.html" class="w-16 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 my-4 ">
+            <main class="lg:col-span-2 border border-gray-400 p-4 bg-[#F2E8D5] dark:bg-[#3D3025]">
+                <h1 class="font-bold text-3xl md:text-4xl pb-3">WireGuard VPN</h1>
+                <h3 class="font-bold text-xl md:text-2xl pb-3">Veilig bij mijn thuisnetwerk van buitenaf</h3>
+                <div class="border border-gray-400 w-full aspect-square sm:aspect-video mb-4">
+                    <img src="assets/images/vpn.webp" alt="Illustratie van het wireguard project" class="w-full h-full object-contain">
+                </div>
+
+                <h3 class="font-bold text-xl md:text-2xl pb-3">Over het project</h3>
+                <p class="pb-3">
+                    Ik zette op een Raspberry Pi een VPN-server op met WireGuard. Daarmee kan ik vanaf mijn laptop of telefoon veilig verbinding maken met mijn thuisnetwerk, ook als ik op school of onderweg ben. Alle verkeer tussen mijn toestel en thuis is dan versleuteld.
+                </p>
+
+                <h3 class="font-bold text-xl md:text-2xl pb-3">De uitdaging</h3>
+                <p class="pb-3 max-w-prose">
+                    Mijn thuisnetwerk is niet rechtstreeks bereikbaar vanaf het internet. Ik moest een poort in de router openzetten, een vast IP-adres voor de Pi instellen en met sleutels werken in plaats van wachtwoorden. Een fout in die instellingen kan het netwerk onveilig maken, dus ik moest nauwkeurig te werk gaan.
+                </p>
+
+                <h3 class="font-bold text-xl md:text-2xl pb-3">Mijn aanpak</h3>
+                <ol class="list-decimal pl-6 pb-3">
+                    <li>Ik installeerde WireGuard op de Raspberry Pi en maakte de sleutels aan.</li>
+                    <li>Ik stelde in de router een poortdoorverwijzing in naar de Pi.</li>
+                    <li>Ik installeerde WireGuard op mijn laptop en telefoon en testte de verbinding via mobiel internet.</li>
+                </ol>
+
+                <h3 class="font-bold text-xl md:text-2xl pb-3">Resultaat</h3>
+                <p class="pb-3">
+                    Ik kan van buitenaf veilig bij mijn thuisnetwerk, bijvoorbeeld bij de bestanden op mijn netwerkschijf. Op openbare wifi is mijn verkeer ook beschermd.
+                </p>
+
+                <h3 class="font-bold text-xl md:text-2xl pb-3">Wat heb ik geleerd</h3>
+                <p class="pb-3">
+                    Ik leerde hoe een VPN werkt, wat poortdoorverwijzing is en hoe je met sleutels in plaats van wachtwoorden werkt. Ik merkte ook dat veiligheid vooral draait om kleine instellingen die je goed moet controleren.
+                </p>
+
+                <ul class="flex justify-between">
+                    <li><a href="webwiz-project.html" class="inline-flex bg-[#b5692f] border border-gray-400 px-4 py-2 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left preview-icon"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Terug naar vorig project</a></li>
+                    <li><a href="404.html" class="inline-flex bg-[#b5692f] border border-gray-400 px-4 py-2 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400"> Naar volgend project <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+                </ul>
+            </main>
+
+        <aside class="lg:order-first border border-[#C9B48F] p-4 min-w-0 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
+            <div class="flex max-lg:flex-col-reverse justify-between lg:flex-col lg:justify-start gap-4">
+                <div class="border border-[#C9B48F] shrink-0 max-lg:h-35 max-lg:w-50 max-lg:mx-auto lg:w-full lg:h-auto lg:aspect-video">
+                    <img src="assets/images/network-illustration.webp" alt="Illustratie van de about me">
+                </div>
+                <div class="min-w-0">
+                   <h2 class="font-bold text-xl pb-2 text-left">Over mij</h2>
+                   <p class="pb-3">Hallo, mijn naam is Elmin Pijuk. Ik ben student aan AP Hogeschool Antwerpen. Ik ben 20 jaar oud en in mijn vrije tijd game ik graag en ga ik vaak buiten wandelen. Ik studeer graduaat systeem- en netwerkbeheer.</p>
+                   <p class="pb-3">Ik ben iemand die graag begrijpt hoe dingen werken. Als er een technisch probleem is, wil ik weten waar het vandaan komt en hoe ik het kan oplossen. Daarbij probeer ik rustig en stap voor stap te werken.</p>
+                   <p class="pb-3">Tijdens mijn opleiding wil ik vooral veel praktijkervaring opdoen. Later zou ik graag aan de slag gaan als systeem- of netwerkbeheerder, in een team waar ik kan blijven bijleren.</p>
+               </div>
+            </div>
+        </aside>
+
+        <footer class="bg-[#916747] col-span-full text-white flex flex-wrap justify-between items-center gap-x-4 gap-y-2 sm:flex-nowrap sm:flex-row sm:gap-2 border border-gray-400 p-3 rounded-md">
+            <p>Elmin Pijuk</p>
+            <div class="break-words">
+                <p>elmin.pijuk@student.ap.be</p>
+                <p>AP Hogeschool Antwerpen</p>
+            </div>
+            <p>&copy; 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

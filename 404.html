@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Error Elmin Pijuk</title>
+    <link rel="canonical" href="https://elmin-pijuk.netlify.app/404">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+        @layer base {
+            html { color-scheme: light; }
+            html.dark { color-scheme: dark; }
+        }
+    </style>
+    <link rel="icon" type="image/webp" href="/assets/images/beelogo-32x32.webp">
+    <script defer src="/js/darkmode.js"></script>
+</head>
+<body class="bg-[#E8DAC2] text-gray-900 dark:bg-[#241B13] dark:text-[#F2E8D5]">
+
+    <div class="max-w-6xl mx-auto px-4 py-4">
+
+        <header class="flex flex-wrap sm:flex-nowrap flex-row-reverse justify-between items-center border border-[#C9B48F] p-3 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
+            <a href="/index.html" aria-label="Logo" class="border border-gray-400 block w-12 h-12 shrink-0">
+                <img src="/assets/images/beelogo.webp" alt="Logo van de website">
+            </a>
+            <button id="modus-knop" type="button" class="cursor-pointer sm:ml-auto sm:mr-4 border border-gray-400 w-25 h-10 rounded-md hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">Dark mode</button>
+            <input type="checkbox" id="menu" class="peer sr-only">
+            <label for="menu" aria-label="Menu" class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 peer-focus-visible:outline-2 sm:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
+                    <path d="M4 5h16"/>
+                    <path d="M4 12h16"/>
+                    <path d="M4 19h16"/>
+                </svg>
+            </label>
+            <nav class="relative hidden w-full peer-checked:block sm:block sm:w-auto">
+                <ul class="flex flex-col mt-1 gap-1 min-w-32 border border-gray-400 text-center rounded-md bg-[#E8DAC2] dark:bg-[#3D3025] p-3 sm:mt-0 sm:flex-row sm:flex-wrap sm:gap-x-4 sm:py-2 sm:min-w-0 sm:bg-transparent">
+                    <li><a href="index.html" class="w-15 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">home</a></li>
+                    <li><a href="portfolio.html" class="w-17 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">portfolio</a></li>
+                    <li><a href="null2-project.html" class="w-15 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">project</a></li>
+                    <li><a href="contact.html" class="w-16 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="bg-[#F2E8D5] dark:bg-[#3D3025] border border-[#C9B48F] rounded-md my-6 p-6 min-h-[500px] flex items-center justify-center">
+            <main class="w-full max-w-xl mx-auto">
+            <h1 class="text-3xl font-bold">Deze pagina bestaat niet</h1>
+            <p class="mt-4 text-gray-700 dark:text-gray-300">Het adres dat je intikte, klopt niet meer, moet verder aan gewerkt worden of heeft nooit bestaan. Geen zorgen: hieronder vind je de weg terug.</p>
+            <ul class="mt-4 list-disc pl-6">
+                <li><a href="https://elmin-pijuk.netlify.app/" class="text-blue-700 underline dark:text-blue-300">Naar de startpagina</a></li>
+                <li><a href="https://elmin-pijuk.netlify.app/portfolio.html" class="text-blue-700 underline dark:text-blue-300">Naar mijn projecten</a></li>
+                <li><a href="https://elmin-pijuk.netlify.app/contact.html" class="text-blue-700 underline dark:text-blue-300">Contact opnemen</a></li>
+            </ul>
+            <div class="mt-6 w-full max-w-150"><img src="assets/images/bee404.webp" alt="" class="w-100 h-100 border border-gray-400 ml-20"></div>
+        </main>
+        </div>
+
+    </div>
+</body>
+</html>

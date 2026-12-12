@@ -13,65 +13,104 @@
             html.dark { color-scheme: dark; }
         }
     </style>
+    <link rel="canonical" href="https://elmin-pijuk.netlify.app/index">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <script defer src="js/darkmode.js"></script>
+    <link rel="icon" type="image/png" href="assets/images/beelogo-32x32.webp">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Elmin Pijuk">
+    <meta property="og:title" content="Elmin Pijuk portfolio netwerkbeheer">
+    <meta property="og:description" content="Bekijk mijn projecten rond netwerken, VPN's en een zelfgebouwde handheldconsole, en neem contact met me op.">
+    <meta property="og:url" content="https://elmin-pijuk.netlify.app/">
+    <meta property="og:image" content="https://elmin-pijuk.netlify.app/assets/images/beelogo-1200x630.webp">
+    <meta property="og:image:alt" content="Bijlogo van website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Elmin Pijuk",
+            "url": "https://elmin-pijuk.netlify.app/",
+            "jobTitle": "Student systeem- en netwerkbeheer",
+            "affiliation": {
+                "@type": "CollegeOrUniversity",
+                "name": "AP Hogeschool Antwerpen"
+            },
+            "knowsAbout": ["netwerkbeheer", "webservers", "webtechnologie"]
+            "sameAs": ["https://github.com/elmin-balloon"]
+        }
+    </script>
 </head>
 <body class="bg-[#E8DAC2] dark:bg-[#241B13] dark:text-[#F2E8D5]">
-    <img src="assets/images/Transparante honingraat in hoeken.webp" alt="" class="fixed inset-0 w-full h-full object-cover -z-10">
-<div class="max-w-6xl mx-auto px-4 py-4">
+    <img src="assets/images/Transparante honingraat in hoeken.webp" alt="Achtergrond van pagina" class="fixed inset-0 w-full h-full object-cover -z-10">
 
-    <header class="flex justify-between items-center sm:flex-row-reverse border border-[#C9B48F] p-3 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
-        <a href="index.html" aria-label="Logo" class="border border-gray-400 block w-12 h-12 shrink-0"><img src="assets/images/beelogo.png" alt=""></a>
-        <button id="modus-knop" type="button" class="cursor-pointer ml-150 border border-gray-400 w-25 h-10 rounded-md">Dark mode</button>
-        <nav class="relative">
+    <div class="max-w-6xl mx-auto px-4 py-4">
+
+        <header class="flex flex-wrap sm:flex-nowrap flex-row-reverse justify-between items-center border border-[#C9B48F] p-3 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
+            <a href="index.html" aria-label="Logo" class="border border-gray-400 block w-12 h-12 shrink-0">
+                <img src="assets/images/beelogo.webp" alt="Logo van de website">
+            </a>
+            <button id="modus-knop" type="button" class="cursor-pointer sm:ml-auto sm:mr-4 border border-gray-400 w-25 h-10 rounded-md hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">Dark mode</button>
             <input type="checkbox" id="menu" class="peer sr-only">
-            <label for="menu" aria-label="Menu" class="sm:hidden block border border-gray-400 bg-white dark:bg-[#3D3025] px-3 py-1 text-2xl cursor-pointer peer-focus-visible:outline">&#9776;</label>
-            <ul class="hidden peer-checked:flex flex-col absolute right-0 mt-1 z-10 gap-1 min-w-32 border border-gray-400 rounded-md bg-white dark:bg-[#3D3025] p-3 sm:static sm:mt-0 sm:flex sm:flex-row sm:flex-wrap sm:gap-x-4 sm:py-2 sm:min-w-0 sm:bg-transparent">
-                <li><a href="index.html" class="block py-1 sm:py-0 font-bold underline hover:bg-[#916747]">home</a></li>
-                <li><a href="portfolio.html" class="block py-1 sm:py-0 hover:bg-[#916747]">portfolio</a></li>
-                <li><a href="project.html" class="block py-1 sm:py-0 hover:bg-[#916747]">project</a></li>
-                <li><a href="contact.html" class="block py-1 sm:py-0 hover:bg-[#916747]">contact</a></li>
-            </ul>
-        </nav>
-    </header>
+            <label for="menu" aria-label="Menu" class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 peer-focus-visible:outline-2 sm:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
+                    <path d="M4 5h16"/>
+                    <path d="M4 12h16"/>
+                    <path d="M4 19h16"/>
+                </svg>
+            </label>
+            <nav class="relative hidden w-full peer-checked:block sm:block sm:w-auto">
+                <ul class="flex flex-col mt-1 gap-1 min-w-32 border border-gray-400 text-center rounded-md bg-[#E8DAC2] dark:bg-[#3D3025] p-3 sm:mt-0 sm:flex-row sm:flex-wrap sm:gap-x-4 sm:py-2 sm:min-w-0 sm:bg-transparent">
+                    <li><a href="index.html" class="w-15 h-9 pt-1.5 block pb-2 sm:pb-0 font-bold underline hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">home</a></li>
+                    <li><a href="portfolio.html" class="w-17 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">portfolio</a></li>
+                    <li><a href="null2-project.html" class="w-15 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">project</a></li>
+                    <li><a href="contact.html" class="w-16 h-9 pt-1.5 block pb-2 sm:pb-0 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400">contact</a></li>
+                </ul>
+            </nav>
+        </header>
 
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 my-4">
-        <main class="lg:col-span-2 border border-[#C9B48F] p-4 min-w-0 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
-            <div class="border border-gray-400 w-full aspect-video mb-4"><img src="assets/images/indexbanner.png" alt="" class="w-full h-full"></div>
-            <h1 class="font-bold text-2xl sm:text-3xl md:text-4xl pb-3">Welkom op mijn website</h1>
-            <p class="pb-3">Welkom op mijn persoonlijke website! Hier kom je meer te weten over wie ik ben, wat ik studeer en waar ik aan werk. Ik gebruik deze website om mijn kennis en projecten op een overzichtelijke manier te tonen. Zo kan je zien hoe ik tijdens mijn opleiding stap voor stap groei. Het bijenthema past daar goed bij: bijen werken hard en goed samen, net zoals de toestellen in een netwerk.</p>
-            <p class="pb-3">Ik volg het graduaat systeem- en netwerkbeheer aan AP Hogeschool Antwerpen. In deze opleiding leer ik hoe computernetwerken en servers werken en hoe je ze installeert, beheert en beveiligt. Denk aan het instellen van routers en switches, het werken met Windows en Linux en het oplossen van technische problemen. Wat ik interessant vind, is dat je de theorie meteen in de praktijk kan toepassen. Als iets niet werkt, zoek ik stap voor stap naar de oorzaak.</p>
-            <p class="pb-3">Bijna alles wat we vandaag doen, hangt af van een netwerk: e-mails versturen, films streamen, online betalen en samen gamen. De meeste mensen staan daar pas bij stil wanneer het internet uitvalt. Ik wil begrijpen wat er achter de schermen gebeurt en ervoor kunnen zorgen dat systemen veilig en betrouwbaar blijven. Goede systeembeheerders zijn in veel bedrijven onmisbaar, en dat maakt het voor mij een boeiend vakgebied waarin altijd iets nieuws te leren valt.</p>
-            <p class="pb-3">Op de portfoliopagina zie je een overzicht van mijn werk en de vaardigheden die ik tot nu toe heb opgebouwd. Op de projectpagina lees je meer over een project waaraan ik werk: wat het doel is, hoe ik het aanpak en wat ik ervan leer. Heb je een vraag of wil je contact opnemen? Ga dan naar de contactpagina of stuur mij een e-mail. Bedankt voor je bezoek en veel plezier op mijn website!</p>
-            <p class="pb-3">Klik op de knop om naar mijn portfolio te gaan</p>
-            <a href="portfolio.html" class="inline-block border border-gray-400 px-4 py-2 bg-[#b5692f] dark:text-white rounded-md">Bekijk mijn portfolio</a>
-        </main>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 my-4">
+            <main class="lg:col-span-2 border border-[#C9B48F] p-4 min-w-0 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
+                <div class="border border-gray-400 w-full aspect-video mb-4">
+                    <img src="assets/images/indexbanner.webp" alt="Illustratie van de hoofdpagina" class="w-full h-full">
+                </div>
+                <h1 class="font-bold text-2xl sm:text-3xl md:text-4xl pb-3">Welkom op mijn website</h1>
+                <p class="pb-3">Welkom op mijn persoonlijke website! Hier kom je meer te weten over wie ik ben, wat ik studeer en waar ik aan werk. Ik gebruik deze website om mijn kennis en projecten op een overzichtelijke manier te tonen. Zo kan je zien hoe ik tijdens mijn opleiding stap voor stap groei. Het bijenthema past daar goed bij: bijen werken hard en goed samen, net zoals de toestellen in een netwerk.</p>
+                <p class="pb-3">Ik volg het graduaat systeem- en netwerkbeheer aan AP Hogeschool Antwerpen. In deze opleiding leer ik hoe computernetwerken en servers werken en hoe je ze installeert, beheert en beveiligt. Denk aan het instellen van routers en switches, het werken met Windows en Linux en het oplossen van technische problemen. Wat ik interessant vind, is dat je de theorie meteen in de praktijk kan toepassen. Als iets niet werkt, zoek ik stap voor stap naar de oorzaak.</p>
+                <p class="pb-3">Bijna alles wat we vandaag doen, hangt af van een netwerk: e-mails versturen, films streamen, online betalen. De meeste mensen staan daar pas bij stil wanneer het internet uitvalt. Ik wil begrijpen wat er achter de schermen gebeurt en ervoor kunnen zorgen dat systemen veilig en betrouwbaar blijven. Goede systeembeheerders zijn in veel bedrijven onmisbaar, en dat maakt het voor mij een boeiend vakgebied waarin altijd iets nieuws te leren valt.</p>
+                <p class="pb-3">Op de portfoliopagina zie je een overzicht van mijn werk en de vaardigheden die ik tot nu toe heb opgebouwd. Op de projectpagina lees je meer over een project waaraan ik werk: wat het doel is, hoe ik het aanpak en wat ik ervan leer. Heb je een vraag of wil je contact opnemen? Ga dan naar de contactpagina of stuur mij een e-mail. Bedankt voor je bezoek en veel plezier op mijn website!</p>
+                <p class="pb-3">Klik op de knop om naar mijn portfolio te gaan</p>
+                <a href="portfolio.html" class="inline-block border border-gray-400 px-4 py-2 bg-[#b5692f] dark:text-white rounded-md hover:bg-[#916747] hover:text-white">Bekijk mijn portfolio</a>
+            </main>
 
         <aside class="lg:order-first border border-[#C9B48F] p-4 min-w-0 bg-[#F2E8D5] dark:bg-[#3D3025] rounded-md">
-            <div class="flex flex-row-reverse justify-between lg:flex-col lg:justify-start gap-4">
-                <div class="border border-[#C9B48F] shrink-0 w-24 h-24 sm:w-40 sm:h-40 lg:w-full lg:h-auto lg:aspect-video"><img src="assets/images/network-illustration.png" alt=""></div>
-                <div class="min-w-0">
-                    <h2 class="font-bold text-xl pb-2 text-left">Over mij</h2>
-                    <p class="pb-3">Hallo, mijn naam is Elmin Pijuk. Ik ben student aan AP Hogeschool Antwerpen. Ik ben 20 jaar oud en in mijn vrije tijd game ik graag en ga ik vaak buiten wandelen. Ik studeer graduaat systeem- en netwerkbeheer.</p>
-                    <p class="pb-3">Ik ben iemand die graag begrijpt hoe dingen werken. Als er een technisch probleem is, wil ik weten waar het vandaan komt en hoe ik het kan oplossen. Daarbij probeer ik rustig en stap voor stap te werken.</p>
-                    <p class="pb-3">Tijdens mijn opleiding wil ik vooral veel praktijkervaring opdoen. Later zou ik graag aan de slag gaan als systeem- of netwerkbeheerder, in een team waar ik kan blijven bijleren.</p>
+            <div class="flex max-lg:flex-col-reverse justify-between lg:flex-col lg:justify-start gap-4">
+                <div class="border border-[#C9B48F] shrink-0 max-lg:h-35 max-lg:w-50 max-lg:mx-auto lg:w-full lg:h-auto lg:aspect-video">
+                    <img src="assets/images/network-illustration.webp" alt="Illustratie van de about me">
                 </div>
+                <div class="min-w-0">
+                   <h2 class="font-bold text-xl pb-2 text-left">Over mij</h2>
+                   <p class="pb-3">Hallo, mijn naam is Elmin Pijuk. Ik ben student aan AP Hogeschool Antwerpen. Ik ben 20 jaar oud en in mijn vrije tijd game ik graag en ga ik vaak buiten wandelen. Ik studeer graduaat systeem- en netwerkbeheer.</p>
+                   <p class="pb-3">Ik ben iemand die graag begrijpt hoe dingen werken. Als er een technisch probleem is, wil ik weten waar het vandaan komt en hoe ik het kan oplossen. Daarbij probeer ik rustig en stap voor stap te werken.</p>
+                   <p class="pb-3">Tijdens mijn opleiding wil ik vooral veel praktijkervaring opdoen. Later zou ik graag aan de slag gaan als systeem- of netwerkbeheerder, in een team waar ik kan blijven bijleren.</p>
+               </div>
             </div>
         </aside>
+
+        <footer class="bg-[#916747] col-span-full text-white flex flex-wrap justify-between items-center gap-x-4 gap-y-2 sm:flex-nowrap sm:flex-row sm:gap-2 border border-gray-400 p-3 rounded-md">
+            <p>Elmin Pijuk</p>
+            <div class="break-words">
+                <p>elmin.pijuk@student.ap.be</p>
+                <p>AP Hogeschool Antwerpen</p>
+            </div>
+            <p>&copy; 2026</p>
+        </footer>
     </div>
-
-    <footer class="bg-[#916747] dark:text-white flex flex-wrap justify-between items-center gap-x-4 gap-y-2 sm:flex-nowrap sm:flex-row sm:gap-2 border border-gray-400 p-3 rounded-md">
-        <p>Elmin Pijuk</p>
-        <div class="order-last w-full sm:order-none sm:w-auto break-words">
-            <p>elmin.pijuk@student.ap.be</p>
-            <p>AP Hogeschool Antwerpen</p>
-        </div>
-        <p>&copy; 2026</p>
-    </footer>
-
-</div>
 </body>
 </html>

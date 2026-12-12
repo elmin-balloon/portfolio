@@ -8,12 +8,10 @@ function zetModus(donker) {
   }
 }
 
-// begin met de bewaarde keuze, of met de keuze van het toestel
 const bewaard = localStorage.getItem("modus");
 const toestelIsDonker = window.matchMedia("(prefers-color-scheme: dark)").matches;
 zetModus(bewaard ? bewaard === "donker" : toestelIsDonker);
 
-// wissel en bewaar de keuze als de bezoeker op de knop klikt
 if (knop) {
   knop.addEventListener("click", () => {
     const donker = !html.classList.contains("dark");
