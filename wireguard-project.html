@@ -3,23 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wireguard Elmin Pijuk</title>
+    <title>Wireguard-Project Elmin Pijuk</title>
     <meta name="description" content="Hoofdpagina">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <style type="text/tailwindcss">
-        @custom-variant dark (&:where(.dark, .dark *));
-        @layer base {
-            html { color-scheme: light; }
-            html.dark { color-scheme: dark; }
-        }
-    </style>
-    <link rel="canonical" href="https://elmin-pijuk.netlify.app/wireguard-project">
+    <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="canonical" href="https://elmin-pijuk.netlify.app/wireguard-project">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-    <script defer src="js/darkmode.js"></script>
-    <link rel="icon" type="image/png" href="assets/images/beelogo-32x32.webp">
+    <script defer src="js/script.js"></script>
+    <link rel="icon" type="image/webp" href="assets/images/beelogo-32x32.webp">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="nl_BE">
@@ -49,7 +42,7 @@
     </script>
 </head>
 <body class="bg-[#E8DAC2] dark:bg-[#241B13] dark:text-[#F2E8D5]">
-    <img src="assets/images/Transparante honingraat in hoeken.webp" alt="Achtergrond van pagina" class="fixed inset-0 w-full h-full object-cover -z-10">
+    <img src="assets/images/transparante-honingraat.webp" alt="Achtergrond van pagina" class="fixed inset-0 w-full h-full object-cover -z-10">
 
     <div class="max-w-6xl mx-auto px-4 py-4">
 
@@ -77,10 +70,10 @@
         </header>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 my-4 ">
-            <main class="lg:col-span-2 border border-gray-400 p-4 bg-[#F2E8D5] dark:bg-[#3D3025]">
+            <main class="lg:col-span-2 border border-[#C9B48F] p-4 bg-[#F2E8D5] dark:bg-[#3D3025]">
                 <h1 class="font-bold text-3xl md:text-4xl pb-3">WireGuard VPN</h1>
                 <h3 class="font-bold text-xl md:text-2xl pb-3">Veilig bij mijn thuisnetwerk van buitenaf</h3>
-                <div class="border border-gray-400 w-full aspect-square sm:aspect-video mb-4">
+                <div class=" w-full aspect-square sm:aspect-video mb-4">
                     <img src="assets/images/vpn.webp" alt="Illustratie van het wireguard project" class="w-full h-full object-contain">
                 </div>
 
@@ -112,8 +105,8 @@
                 </p>
 
                 <ul class="flex justify-between">
-                    <li><a href="webwiz-project.html" class="inline-flex bg-[#b5692f] border border-gray-400 px-4 py-2 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left preview-icon"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Terug naar vorig project</a></li>
-                    <li><a href="404.html" class="inline-flex bg-[#b5692f] border border-gray-400 px-4 py-2 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400"> Naar volgend project <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+                    <li><a href="webwiz-project.html" class="inline-flex bg-[#b5692f] rounded-md border border-gray-400 px-4 py-2 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left preview-icon"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Terug naar vorig project</a></li>
+                    <li><a href="404.html" class="inline-flex bg-[#b5692f] rounded-md border border-gray-400 px-4 py-2 hover:bg-[#916747] hover:text-white hover:border hover:border-gray-400"> Naar volgend project <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
                 </ul>
             </main>
 
@@ -132,12 +125,12 @@
         </aside>
 
         <footer class="bg-[#916747] col-span-full text-white flex flex-wrap justify-between items-center gap-x-4 gap-y-2 sm:flex-nowrap sm:flex-row sm:gap-2 border border-gray-400 p-3 rounded-md">
-            <p>Elmin Pijuk</p>
+            <p>Student systeem en netwerkbeheer</p>
             <div class="break-words">
                 <p>elmin.pijuk@student.ap.be</p>
                 <p>AP Hogeschool Antwerpen</p>
             </div>
-            <p>&copy; 2026</p>
+            <p>&copy; <span id="jaar">2026</span> Elmin Pijuk</p>
         </footer>
     </div>
 </body>

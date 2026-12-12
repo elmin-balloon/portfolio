@@ -1,1 +1,4 @@
 @import "tailwindcss";
+@source "../*.html";
+@source "../js/*.js";
+@custom-variant dark (&:where(.dark, .dark *));

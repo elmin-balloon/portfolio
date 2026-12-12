@@ -5,21 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home Elmin Pijuk</title>
     <meta name="description" content="Hoofdpagina">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <style type="text/tailwindcss">
-        @custom-variant dark (&:where(.dark, .dark *));
-        @layer base {
-            html { color-scheme: light; }
-            html.dark { color-scheme: dark; }
-        }
-    </style>
-    <link rel="canonical" href="https://elmin-pijuk.netlify.app/index">
+    <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="canonical" href="https://elmin-pijuk.netlify.app/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-    <script defer src="js/darkmode.js"></script>
-    <link rel="icon" type="image/png" href="assets/images/beelogo-32x32.webp">
+    <script defer src="js/script.js"></script>
+    <link rel="icon" type="image/webp" href="assets/images/beelogo-32x32.webp">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="nl_BE">
@@ -42,13 +35,13 @@
                 "@type": "CollegeOrUniversity",
                 "name": "AP Hogeschool Antwerpen"
             },
-            "knowsAbout": ["netwerkbeheer", "webservers", "webtechnologie"]
+            "knowsAbout": ["netwerkbeheer", "webservers", "webtechnologie"],
             "sameAs": ["https://github.com/elmin-balloon"]
         }
     </script>
 </head>
 <body class="bg-[#E8DAC2] dark:bg-[#241B13] dark:text-[#F2E8D5]">
-    <img src="assets/images/Transparante honingraat in hoeken.webp" alt="Achtergrond van pagina" class="fixed inset-0 w-full h-full object-cover -z-10">
+    <img src="assets/images/transparante-honingraat.webp" alt="Achtergrond van pagina" class="fixed inset-0 w-full h-full object-cover -z-10">
 
     <div class="max-w-6xl mx-auto px-4 py-4">
 
@@ -104,12 +97,12 @@
         </aside>
 
         <footer class="bg-[#916747] col-span-full text-white flex flex-wrap justify-between items-center gap-x-4 gap-y-2 sm:flex-nowrap sm:flex-row sm:gap-2 border border-gray-400 p-3 rounded-md">
-            <p>Elmin Pijuk</p>
+            <p>Student systeem en netwerkbeheer</p>
             <div class="break-words">
                 <p>elmin.pijuk@student.ap.be</p>
                 <p>AP Hogeschool Antwerpen</p>
             </div>
-            <p>&copy; 2026</p>
+            <p>&copy; <span id="jaar">2026</span> Elmin Pijuk</p>
         </footer>
     </div>
 </body>
